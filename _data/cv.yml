@@ -38,8 +38,8 @@ cv:
         company: "Graduate Dissertation Research, University of Virginia (2023–2026)"
         summary: "Advisors/Mentors: A. Plunkett, J. C. Tan"
         highlights:
-          - "Identified and characterized >100 candidate protostellar disks using high-resolution archival ALMA continuum images of 17 massive star-forming regions."
-          - "Compared disk orientations to literature outflow orientations and performed complementary IR spectral energy distribution (SED) fitting to test massive star formation model predictions (Telkamp et al. 2026, submitted)."
+          - "Identified and characterized >100 candidate protostellar disks using high-resolution archival ALMA continuum images of 16 massive star-forming regions."
+          - "Compared disk orientations to literature outflow orientations and performed complementary IR spectral energy distribution (SED) fitting to test massive star formation model predictions (Telkamp et al., resubmitted)."
 
       - position: The SOFIA Massive (SOMA) Star Formation Survey
         company: "Graduate Dissertation Research, University of Virginia (2021–2025)"
@@ -101,7 +101,7 @@ cv:
 
     Publications:
       - category: First Author
-        citation: "**Telkamp, Z.**, Plunkett, A., Tan, J. C., 2026, “An Archival ALMA Survey of Disks in Massive Star-Forming Regions,” submitted to ApJ; revisions in progress"
+        citation: "**Telkamp, Z.**, Plunkett, A., Tan, J. C., “An Archival ALMA Survey of Candidate Disks in Massive Star-Forming Regions,” resubmitted to ApJ"
 
       - category: First Author
         citation: "**Telkamp, Z.**, Fedriani, R., Tan, J. C., Law, C. Y., Zhang, Y., Plunkett, A. (+13 co-authors), 2025, “The SOFIA Massive (SOMA) Star Formation Survey. V. Clustered Protostars,” ApJ, 986, 15"
